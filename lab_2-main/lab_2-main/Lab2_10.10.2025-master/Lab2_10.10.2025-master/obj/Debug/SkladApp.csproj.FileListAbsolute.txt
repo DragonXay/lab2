@@ -1,0 +1,10 @@
+C:\Users\Intel\Downloads\Lab2_10.10.2025-master\Lab2_10.10.2025-master\bin\Debug\SkladApp.exe.config
+C:\Users\Intel\Downloads\Lab2_10.10.2025-master\Lab2_10.10.2025-master\bin\Debug\SkladApp.exe
+C:\Users\Intel\Downloads\Lab2_10.10.2025-master\Lab2_10.10.2025-master\bin\Debug\SkladApp.pdb
+C:\Users\Intel\Downloads\Lab2_10.10.2025-master\Lab2_10.10.2025-master\obj\Debug\SkladApp.csproj.AssemblyReference.cache
+C:\Users\Intel\Downloads\Lab2_10.10.2025-master\Lab2_10.10.2025-master\obj\Debug\SkladApp.Properties.Resources.resources
+C:\Users\Intel\Downloads\Lab2_10.10.2025-master\Lab2_10.10.2025-master\obj\Debug\SkladApp.Sklad.resources
+C:\Users\Intel\Downloads\Lab2_10.10.2025-master\Lab2_10.10.2025-master\obj\Debug\SkladApp.csproj.GenerateResource.cache
+C:\Users\Intel\Downloads\Lab2_10.10.2025-master\Lab2_10.10.2025-master\obj\Debug\SkladApp.csproj.CoreCompileInputs.cache
+C:\Users\Intel\Downloads\Lab2_10.10.2025-master\Lab2_10.10.2025-master\obj\Debug\SkladApp.exe
+C:\Users\Intel\Downloads\Lab2_10.10.2025-master\Lab2_10.10.2025-master\obj\Debug\SkladApp.pdb
